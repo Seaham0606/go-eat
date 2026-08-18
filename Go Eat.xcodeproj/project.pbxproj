@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		7A6C08B5EA6E467399F01331 /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 7751E54EEE9C4A7BBDAFBFDC /* Supabase */; };
+		444C9973F7524DD2A7DCD716 /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 7751E54EEE9C4A7BBDAFBFDC /* Supabase */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		DF6143A0302E67CB00B9D87A /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +57,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7A6C08B5EA6E467399F01331 /* Supabase in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -59,6 +65,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				444C9973F7524DD2A7DCD716 /* Supabase in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +119,7 @@
 			);
 			name = "Go Eat";
 			packageProductDependencies = (
+				7751E54EEE9C4A7BBDAFBFDC /* Supabase */,
 			);
 			productName = "Go Eat";
 			productReference = DF614392302E67CA00B9D87A /* Go Eat.app */;
@@ -135,6 +143,7 @@
 			);
 			name = "Go EatTests";
 			packageProductDependencies = (
+				7751E54EEE9C4A7BBDAFBFDC /* Supabase */,
 			);
 			productName = "Go EatTests";
 			productReference = DF61439F302E67CB00B9D87A /* Go EatTests.xctest */;
@@ -195,6 +204,9 @@
 			);
 			mainGroup = DF614389302E67CA00B9D87A;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A905146C01C64CC8B83D04BA /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = DF614393302E67CA00B9D87A /* Products */;
 			projectDirPath = "";
@@ -578,6 +590,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A905146C01C64CC8B83D04BA /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift";
+			requirement = {
+				kind = exactVersion;
+				version = 2.55.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		7751E54EEE9C4A7BBDAFBFDC /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A905146C01C64CC8B83D04BA /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = DF61438A302E67CA00B9D87A /* Project object */;
 }

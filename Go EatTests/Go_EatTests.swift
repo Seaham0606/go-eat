@@ -14,4 +14,9 @@ struct Go_EatTests {
         // Write your test here and use APIs like `#expect(...)` to check expected conditions.
     }
 
+    @Test func supabaseConnectivity() async throws {
+        let count = try await GoEatDataService.shared.testConnection()
+        #expect(count >= 0)
+    }
+
 }
